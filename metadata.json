@@ -1,0 +1,5 @@
+{
+  "name": "SunoTune (Kie.ai)",
+  "description": "A professional AI music generation dashboard powered by Suno AI via Kie.ai API. Create custom songs with lyrics and styles.",
+  "requestFramePermissions": []
+}
